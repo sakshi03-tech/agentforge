@@ -214,7 +214,7 @@ Configuration files are validated with Pydantic before constructing any provider
 - [ ] Streaming responses in `OpenAICompatProvider`, `AnthropicProvider`, and `OllamaProvider` ([issues](https://github.com/Rahul1613/agentforge/issues))
 - [ ] Per-step token budgets in `Executor` ([issues](https://github.com/Rahul1613/agentforge/issues))
 - [ ] Optional MCP tool adapter ([issues](https://github.com/Rahul1613/agentforge/issues))
-- [ ] Export traces to Markdown summary reports ([issues](https://github.com/Rahul1613/agentforge/issues))
+- [x] Export traces to Markdown summary reports ([issues](https://github.com/Rahul1613/agentforge/issues))
 
 ## Contributing
 
